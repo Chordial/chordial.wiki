@@ -24,4 +24,6 @@ Add an endpoint that corresponds to your name and sends some json message like t
 
 Now you need to check to make sure that the server is working and that you can access your endpoint. For that you will need to install [Docker](https://docs.docker.com/engine/installation/). Docker is basically a container that our server will run in so that we can all easily develop it and deploy it without having to worry about differences between our personal computer setups. Dependency hell is one of the biggest frustrations of Node.js and JavaScript development in general, so using Docker will save countless hours of hunting down files on your operating system.
 
+After you have Docker installed, in the chordial-backend directory you should be to enter the command `sudo docker-compose up` and your server will run in a Docker container. Go to localhost:8080/yourname in your browser and make sure your endpoint is working.
+
 After you have changed the files to add your endpoint, `git add <file>` the file you eddited and then commit them like `git commit -m "Add Rick's endpoint`, making sure to write a terse but descriptive, present-tense commit message. Then `git push origin everyone-commits` to push your new changes to the GitHub's version of the everyone-commits branch. Once everyone has finished this, we can do a real pull-request branch merge on Sunday!
