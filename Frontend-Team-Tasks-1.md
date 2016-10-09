@@ -7,7 +7,7 @@ Each card should have some resources in the description to help with the resourc
 To use Xamarin, you will need to know C#. You do not have to be an expert, but you should be familiar with the syntax enough that you can figure out what is going on if you spend some time reading code. There are several resources that I linked, but honestly, there are probably thousands of great tutorials, books, interactive sites, and videos online if you google for them.
 
 ## Task 2: Do a Xamarin tutorial
-I've linked a great Xamarin quick start tutorial in the resources. Setting up the Xamarin environment can be more difficult than anticipated, so I've provided some of my own instructions on another page for Mac. The explanations about the tutorial also apply to Windows, just not the setup stuff. I do not use Windows, but if you are having trouble getting things working, let me know.
+I've linked a great Xamarin quick start tutorial in the resources, and some notes to go along with it [here](https://github.com/Chordial/chordial/wiki/Making-your-first-Xamarin-App). Setting up the Xamarin environment can be more difficult than anticipated, so i've provided some instructions for Mac. If you use Windows, you will need to use Xamarin for Visual Studio  The explanations about the tutorial also apply to Windows, just not the setup stuff. I do not use Windows, but if you are having trouble getting things working, let me know.
 
 ## Task 3: Commit to the Frontend repository
 To do this, you will need to clone the Chordial frontend repo with `git clone https://github.com/Chordial/chordial-frontend`. Then you will need to check out the feature branch we are using for this task by doing `git checkout everyone-commits`.
