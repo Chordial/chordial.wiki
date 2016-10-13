@@ -11,5 +11,6 @@
     * Backend team member
 * Sahil
     * Frontend team member
+    * Backend team member
 * Ziv
     * Frontend team member
